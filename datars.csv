@@ -1,0 +1,251 @@
+ID,Nama Rumah Sakit,Jumlah Fasilitas Medis,Biaya Perawatan (Rp),Rating Pasien,Jarak (km),Waktu Tunggu (menit)
+1,RS Melati Makassar,23,338583,3.37,4.82,23
+2,RS Medistra Makassar,5,337313,4.76,5.97,176
+3,RS Melati Medan,17,591552,4.15,9.72,150
+4,RS Al-Islam Bandung,17,503220,2.73,4.16,94
+5,RS Citra Medika Balikpapan,25,998350,4.31,8.87,36
+6,RS Awal Bros Palembang,12,184071,4.98,1.94,77
+7,RS Santosa Makassar,20,404442,3.38,17.52,67
+8,RS Yarsi Yogyakarta,23,406431,3.53,4.7,49
+9,RS Hermina Jakarta,26,399959,4.53,11.98,131
+10,RS Pusat Jantung Denpasar,26,488930,4.86,8.78,90
+11,RS Mayapada Yogyakarta,30,389257,3.27,9.21,71
+12,RS Sehat Sentosa Balikpapan,12,989300,2.56,19.43,47
+13,RS Kurnia Semarang,6,361634,3.01,10.24,155
+14,RS Siloam Denpasar,20,719506,3.53,3.57,39
+15,RS Al-Islam Denpasar,12,720931,3.54,2.93,57
+16,RS Awal Bros Medan,7,901826,4.94,5.28,90
+17,RS Kasih Ibu Bandung,8,646161,2.5,3.18,60
+18,RS Bethesda Bandung,30,330459,2.62,1.89,140
+19,RS Kasih Ibu Jakarta,23,441319,4.86,6.76,116
+20,RS Graha Medika Bandung,22,619628,4.11,5.69,36
+21,RS Bethesda Bandung,27,453710,4.66,2.09,44
+22,RS Harapan Bunda Semarang,23,304779,4.36,5.4,74
+23,RS Yarsi Bandung,7,948877,4.24,11.45,64
+24,RS Pusat Jantung Yogyakarta,21,517221,2.58,4.91,175
+25,RS Citra Medika Jakarta,25,329188,4.22,14.02,31
+26,RS Santosa Makassar,18,454234,2.79,13.61,37
+27,RS Santosa Surabaya,13,125825,4.51,4.33,149
+28,RS Citra Medika Makassar,25,360653,3.14,21.24,119
+29,RS Medistra Balikpapan,17,736218,2.95,16.21,155
+30,RS Kasih Ibu Bandung,29,587537,2.88,5.84,39
+31,RS Yarsi Semarang,9,816514,4.2,11.02,180
+32,RS Panti Rapih Jakarta,22,374527,2.88,0.9,137
+33,RS Sehat Sentosa Medan,9,492191,2.84,1.12,157
+34,RS Kurnia Balikpapan,17,880318,2.89,9.13,129
+35,RS Harapan Bunda Denpasar,23,972835,3.49,11.63,73
+36,RS Panti Rapih Denpasar,7,346538,3.66,4.96,153
+37,RS Yarsi Makassar,12,975525,3.79,20.67,29
+38,RS Kurnia Denpasar,26,742068,4.38,6.08,108
+39,RS Pusat Jantung Semarang,23,449203,2.61,2.62,136
+40,RS Yarsi Makassar,17,496929,2.75,19.47,33
+41,RS Awal Bros Palembang,16,318866,4.23,2.96,89
+42,RS Awal Bros Semarang,14,729793,4.21,9.23,156
+43,RS Graha Medika Medan,13,290692,2.78,11.95,177
+44,RS Kurnia Palembang,20,560381,2.97,7.7,73
+45,RS Melati Makassar,26,139150,4.88,22.0,74
+46,RS Santosa Jakarta,13,378840,2.71,7.06,63
+47,RS Pusat Jantung Semarang,14,839747,3.37,12.34,135
+48,RS Santosa Palembang,28,711312,3.74,6.97,123
+49,RS Siloam Semarang,17,418084,3.61,3.84,45
+50,RS Bhayangkara Surabaya,9,759632,4.8,6.77,148
+51,RS Siloam Semarang,26,290717,3.89,9.42,134
+52,RS Siloam Palembang,27,101363,4.38,14.78,96
+53,RS Hermina Bandung,22,721023,4.45,4.61,155
+54,RS Awal Bros Yogyakarta,6,719859,3.64,6.08,167
+55,RS Mayapada Denpasar,11,370798,3.96,9.82,89
+56,RS Citra Medika Yogyakarta,30,687084,3.83,0.84,132
+57,RS Permata Hati Surabaya,22,863205,3.53,10.57,137
+58,RS Melati Bandung,18,366658,2.71,3.24,143
+59,RS Bethesda Semarang,22,478130,3.97,4.45,149
+60,RS Sehat Sentosa Surabaya,5,351649,2.69,7.75,153
+61,RS Permata Hati Surabaya,30,976175,2.77,11.47,30
+62,RS Al-Islam Surabaya,26,247386,2.98,12.65,120
+63,RS Bethesda Denpasar,25,286338,4.77,11.99,180
+64,RS Al-Islam Semarang,25,473247,2.91,11.66,78
+65,RS Yarsi Makassar,28,552193,4.34,22.87,45
+66,RS Sehat Sentosa Semarang,29,162120,4.91,4.73,114
+67,RS Sehat Sentosa Yogyakarta,28,924085,2.66,6.4,112
+68,RS Hermina Semarang,19,781849,4.66,6.73,91
+69,RS Kurnia Denpasar,26,891624,4.98,6.75,19
+70,RS Awal Bros Jakarta,24,484939,2.93,6.54,37
+71,RS Mayapada Denpasar,16,886342,3.81,11.94,66
+72,RS Al-Islam Medan,30,968127,3.42,4.41,126
+73,RS Sehat Sentosa Bandung,25,420220,3.18,0.89,165
+74,RS Kasih Ibu Medan,28,215228,4.51,16.55,47
+75,RS Awal Bros Medan,13,457420,3.97,3.33,90
+76,RS Harapan Bunda Medan,30,319110,2.67,6.54,36
+77,RS Bethesda Medan,9,790754,2.55,8.63,144
+78,RS Graha Medika Medan,8,121498,3.18,18.8,138
+79,RS Yarsi Makassar,23,254737,3.46,9.85,175
+80,RS Citra Medika Semarang,6,407048,2.71,11.56,142
+81,RS Bhayangkara Palembang,30,561552,4.67,13.39,79
+82,RS Harapan Bunda Yogyakarta,11,791227,4.1,8.37,108
+83,RS Citra Medika Surabaya,20,683917,3.93,2.99,45
+84,RS Citra Medika Bandung,6,564047,3.94,5.46,123
+85,RS Mayapada Bandung,27,476270,4.66,3.27,63
+86,RS Siloam Makassar,23,908354,2.83,18.94,57
+87,RS Citra Medika Denpasar,26,729658,2.83,10.69,141
+88,RS Kasih Ibu Palembang,16,721822,4.62,3.22,147
+89,RS Bhayangkara Palembang,24,615850,4.48,13.35,116
+90,RS Kasih Ibu Surabaya,14,795812,2.9,3.77,151
+91,RS Medistra Denpasar,11,329313,4.59,8.87,81
+92,RS Siloam Semarang,9,571746,2.62,9.9,47
+93,RS Kurnia Medan,16,422078,4.02,12.9,59
+94,RS Kurnia Jakarta,20,528128,3.74,12.18,86
+95,RS Permata Hati Bandung,6,415027,3.72,7.09,126
+96,RS Melati Balikpapan,18,565324,3.55,19.8,117
+97,RS Pusat Jantung Makassar,24,192648,2.61,3.27,59
+98,RS Panti Rapih Makassar,13,572872,4.93,14.93,180
+99,RS Awal Bros Palembang,11,417369,2.8,1.31,60
+100,RS Melati Yogyakarta,19,542378,3.45,4.59,40
+101,RS Panti Rapih Palembang,19,299204,3.94,9.63,119
+102,RS Siloam Balikpapan,16,765503,4.15,4.42,54
+103,RS Santosa Makassar,6,495162,3.72,21.98,177
+104,RS Bethesda Balikpapan,29,370077,2.96,17.4,18
+105,RS Melati Palembang,28,150870,3.44,16.03,103
+106,RS Kasih Ibu Yogyakarta,8,290702,3.05,6.53,56
+107,RS Melati Medan,16,530368,3.76,14.97,64
+108,RS Kurnia Medan,13,433070,4.41,18.63,91
+109,RS Yarsi Jakarta,21,928072,4.06,4.34,27
+110,RS Harapan Bunda Jakarta,11,710808,2.57,4.29,145
+111,RS Yarsi Balikpapan,19,353839,4.16,8.94,144
+112,RS Citra Medika Bandung,13,565299,4.44,4.19,180
+113,RS Yarsi Jakarta,19,154190,3.08,3.36,10
+114,RS Medistra Palembang,20,607952,4.6,5.78,159
+115,RS Bhayangkara Bandung,28,551349,4.09,8.18,91
+116,RS Graha Medika Denpasar,10,921633,4.7,8.84,153
+117,RS Harapan Bunda Surabaya,29,186400,4.14,1.79,10
+118,RS Citra Medika Bandung,14,744445,2.96,0.76,120
+119,RS Sehat Sentosa Palembang,5,931465,4.63,4.47,11
+120,RS Hermina Makassar,6,796777,2.95,4.84,39
+121,RS Panti Rapih Balikpapan,11,713433,3.9,3.92,50
+122,RS Harapan Bunda Semarang,26,944571,3.45,1.38,34
+123,RS Graha Medika Balikpapan,22,864933,2.52,4.46,34
+124,RS Harapan Bunda Medan,13,956218,4.94,14.05,63
+125,RS Santosa Yogyakarta,6,530714,4.43,5.32,109
+126,RS Awal Bros Medan,18,932698,4.52,0.68,11
+127,RS Melati Makassar,20,653328,2.52,10.83,94
+128,RS Panti Rapih Surabaya,26,270219,4.79,2.07,62
+129,RS Bethesda Surabaya,10,775764,3.46,11.76,173
+130,RS Al-Islam Denpasar,17,958571,4.86,11.29,28
+131,RS Kurnia Jakarta,24,149321,3.31,1.13,30
+132,RS Kasih Ibu Surabaya,28,975552,3.95,6.13,16
+133,RS Bethesda Semarang,29,476745,4.13,3.55,54
+134,RS Al-Islam Jakarta,21,560034,4.74,4.51,120
+135,RS Pusat Jantung Surabaya,25,520876,2.57,12.93,150
+136,RS Melati Denpasar,19,328707,3.22,11.45,107
+137,RS Mayapada Surabaya,20,681360,3.97,10.23,87
+138,RS Harapan Bunda Semarang,23,883632,2.73,8.67,32
+139,RS Al-Islam Makassar,29,954314,4.81,15.63,105
+140,RS Kurnia Denpasar,12,478143,4.13,11.99,153
+141,RS Melati Palembang,14,795390,3.25,8.27,98
+142,RS Graha Medika Medan,16,432850,4.35,7.43,46
+143,RS Bhayangkara Yogyakarta,28,925562,3.92,6.67,89
+144,RS Mayapada Jakarta,26,558589,4.28,2.15,114
+145,RS Pusat Jantung Semarang,26,353092,2.7,12.41,176
+146,RS Bhayangkara Semarang,17,998372,2.97,12.67,115
+147,RS Bethesda Makassar,10,137841,3.19,14.18,93
+148,RS Harapan Bunda Semarang,24,847259,3.47,3.97,157
+149,RS Bethesda Jakarta,25,427955,2.74,11.08,142
+150,RS Mayapada Palembang,13,346238,2.76,12.01,26
+151,RS Sehat Sentosa Balikpapan,17,632953,2.71,5.12,170
+152,RS Kasih Ibu Palembang,7,215861,4.47,6.41,50
+153,RS Santosa Denpasar,22,207742,2.99,6.16,12
+154,RS Panti Rapih Jakarta,23,806614,2.55,5.37,173
+155,RS Siloam Jakarta,5,502559,3.33,4.07,168
+156,RS Santosa Bandung,22,310184,4.34,5.81,174
+157,RS Sehat Sentosa Surabaya,22,230490,4.9,8.26,141
+158,RS Pusat Jantung Surabaya,15,564527,2.95,14.75,68
+159,RS Panti Rapih Makassar,9,579886,4.61,20.07,50
+160,RS Citra Medika Makassar,7,717100,4.01,24.37,138
+161,RS Kasih Ibu Yogyakarta,14,355964,4.35,1.62,28
+162,RS Siloam Palembang,10,222545,3.52,15.11,29
+163,RS Pusat Jantung Makassar,6,234734,4.86,5.92,146
+164,RS Yarsi Jakarta,25,903930,4.82,1.46,123
+165,RS Santosa Yogyakarta,23,210244,2.87,2.8,92
+166,RS Hermina Palembang,29,304173,2.87,11.06,118
+167,RS Santosa Medan,13,748712,2.81,7.56,131
+168,RS Hermina Makassar,19,115842,3.77,2.04,145
+169,RS Graha Medika Medan,28,307971,3.11,4.95,92
+170,RS Pusat Jantung Semarang,22,632033,4.55,1.46,90
+171,RS Pusat Jantung Bandung,27,989824,3.5,4.33,156
+172,RS Santosa Semarang,13,867506,3.62,8.55,89
+173,RS Pusat Jantung Jakarta,11,277877,3.94,1.47,67
+174,RS Siloam Palembang,5,107760,2.81,3.06,63
+175,RS Bhayangkara Medan,12,515283,4.75,19.96,102
+176,RS Citra Medika Bandung,21,696460,4.98,8.19,44
+177,RS Graha Medika Balikpapan,27,866443,2.96,12.22,156
+178,RS Melati Palembang,7,448054,4.46,2.49,103
+179,RS Graha Medika Semarang,21,956926,4.99,8.68,174
+180,RS Panti Rapih Jakarta,14,316220,2.8,2.55,156
+181,RS Permata Hati Makassar,9,901954,3.16,15.75,131
+182,RS Yarsi Medan,11,729745,4.72,7.75,137
+183,RS Medistra Denpasar,26,446232,3.37,7.52,112
+184,RS Panti Rapih Balikpapan,6,287281,3.69,10.4,113
+185,RS Mayapada Semarang,29,221909,4.55,13.32,43
+186,RS Pusat Jantung Medan,24,370178,3.02,5.08,104
+187,RS Yarsi Balikpapan,10,937112,2.79,8.91,99
+188,RS Panti Rapih Balikpapan,25,151410,3.95,18.47,93
+189,RS Siloam Semarang,30,249269,4.39,7.56,180
+190,RS Awal Bros Makassar,12,395878,3.7,20.62,117
+191,RS Panti Rapih Balikpapan,25,952366,2.58,15.96,160
+192,RS Panti Rapih Jakarta,21,201214,2.85,8.11,100
+193,RS Siloam Denpasar,22,978659,3.46,4.11,51
+194,RS Pusat Jantung Jakarta,13,277461,4.35,10.66,103
+195,RS Kurnia Bandung,9,229539,3.83,6.92,33
+196,RS Mayapada Semarang,6,609474,2.55,14.46,114
+197,RS Awal Bros Jakarta,18,708658,3.3,5.2,63
+198,RS Kasih Ibu Makassar,29,696253,2.94,24.37,159
+199,RS Yarsi Semarang,27,804913,2.69,14.65,113
+200,RS Al-Islam Semarang,26,608605,2.76,11.4,75
+201,RS Harapan Bunda Yogyakarta,21,637888,4.95,2.83,108
+202,RS Harapan Bunda Palembang,7,703441,2.77,0.78,38
+203,RS Melati Medan,24,288341,3.14,5.05,167
+204,RS Siloam Jakarta,20,629735,3.99,2.29,15
+205,RS Kurnia Surabaya,6,154452,2.66,10.12,67
+206,RS Harapan Bunda Denpasar,18,940840,4.92,8.3,49
+207,RS Awal Bros Yogyakarta,8,475944,3.39,6.89,50
+208,RS Sehat Sentosa Denpasar,20,946912,2.51,5.85,97
+209,RS Al-Islam Yogyakarta,10,228127,4.82,5.54,104
+210,RS Bhayangkara Semarang,6,286684,2.59,5.74,178
+211,RS Citra Medika Makassar,10,866413,4.2,2.69,38
+212,RS Harapan Bunda Jakarta,22,885378,2.87,11.87,67
+213,RS Medistra Bandung,12,731852,3.55,11.7,104
+214,RS Sehat Sentosa Yogyakarta,14,163186,4.99,0.79,107
+215,RS Mayapada Semarang,9,554111,2.76,8.12,83
+216,RS Bhayangkara Palembang,28,559174,3.46,13.16,44
+217,RS Kasih Ibu Yogyakarta,9,369606,3.52,3.2,58
+218,RS Harapan Bunda Medan,22,834103,4.3,15.94,166
+219,RS Graha Medika Medan,5,208643,2.54,9.3,178
+220,RS Santosa Yogyakarta,20,600501,3.49,3.3,53
+221,RS Siloam Surabaya,20,258335,4.77,5.46,109
+222,RS Permata Hati Medan,21,874051,4.34,10.61,161
+223,RS Mayapada Jakarta,10,269529,3.13,7.51,20
+224,RS Bhayangkara Jakarta,28,350909,3.29,9.58,118
+225,RS Kurnia Bandung,6,231689,2.92,1.77,30
+226,RS Al-Islam Yogyakarta,24,926355,3.66,9.1,51
+227,RS Mayapada Yogyakarta,15,948295,2.88,1.83,11
+228,RS Hermina Makassar,27,460969,4.46,18.65,144
+229,RS Kurnia Palembang,24,268505,2.56,10.26,46
+230,RS Medistra Yogyakarta,12,192571,3.9,8.16,43
+231,RS Hermina Medan,6,573706,2.6,5.25,170
+232,RS Graha Medika Yogyakarta,14,201071,4.72,9.87,145
+233,RS Kurnia Bandung,19,231834,2.75,7.63,76
+234,RS Bethesda Bandung,27,386431,3.22,6.71,176
+235,RS Santosa Jakarta,10,336256,3.43,3.48,13
+236,RS Bethesda Jakarta,8,351843,2.62,8.75,158
+237,RS Mayapada Palembang,24,263409,4.34,11.11,39
+238,RS Sehat Sentosa Yogyakarta,14,982369,4.1,4.13,130
+239,RS Medistra Jakarta,13,647882,3.0,2.98,82
+240,RS Kurnia Jakarta,14,573477,3.86,6.34,163
+241,RS Graha Medika Jakarta,30,867510,2.76,9.14,177
+242,RS Santosa Jakarta,23,897737,3.09,7.46,167
+243,RS Sehat Sentosa Semarang,24,651901,4.68,4.73,98
+244,RS Bethesda Semarang,19,172994,3.4,10.49,120
+245,RS Bethesda Jakarta,26,503378,3.7,11.01,86
+246,RS Graha Medika Jakarta,19,311298,2.94,14.58,50
+247,RS Awal Bros Yogyakarta,15,610656,3.82,1.79,121
+248,RS Kasih Ibu Palembang,22,225496,2.75,1.8,124
+249,RS Awal Bros Semarang,17,184496,3.55,3.03,33
+250,RS Melati Medan,25,528215,3.48,14.27,118
